@@ -159,22 +159,22 @@ s := sp.New(custom)
 | braille | 10 | 80ms | ⠋ |
 | braillewave | 8 | 100ms | ⠁⠂⠄⡀ |
 | dna | 12 | 80ms | ⠋⠉⠙⠚ |
-| scan | 10 | 70ms | (bar sweep) |
-| rain | 12 | 100ms | (droplets) |
-| scanline | 8 | 120ms | (fill sweep) |
-| line | 10 | 70ms | (horizontal line) |
-| pulse | 5 | 180ms | (expanding ring) |
-| snake | 16 | 80ms | (trailing dot) |
-| sparkle | 6 | 150ms | (random twinkle) |
-| cascade | 14 | 60ms | (diagonal wave) |
-| columns | 32 | 60ms | (column fill) |
-| orbit | 8 | 100ms | (orbiting dot) |
-| breathe | 15 | 100ms | (expand/contract) |
-| waverows | 16 | 90ms | (sine wave) |
-| checkerboard | 4 | 250ms | (alternating grid) |
-| helix | 16 | 80ms | (double helix) |
-| fillsweep | 12 | 100ms | (fill up/down) |
-| diagswipe | 16 | 60ms | (diagonal fill) |
+| scan | 10 | 70ms | ⠀⠀⠀⠀ |
+| rain | 12 | 100ms | ⢁⠂⠔⠈ |
+| scanline | 8 | 120ms | ⠉⠉⠉ |
+| line | 10 | 70ms | ⠀⠀⠀⠀ |
+| pulse | 5 | 180ms | ⠀⠶⠀ |
+| snake | 16 | 80ms | ⣁⡀ |
+| sparkle | 6 | 150ms | ⡡⠊⢔⠡ |
+| cascade | 14 | 60ms | ⠀⠀⠀⠀ |
+| columns | 32 | 60ms | ⡀⠀⠀ |
+| orbit | 8 | 100ms | ⠃ |
+| breathe | 15 | 100ms | ⠀ |
+| waverows | 16 | 90ms | ⠋⠉⠉⠑ |
+| checkerboard | 4 | 250ms | ⢕⢕⢕ |
+| helix | 16 | 80ms | ⠪⠭⠪⠭ |
+| fillsweep | 12 | 100ms | ⣀⣀ |
+| diagswipe | 16 | 60ms | ⠁⠀ |
 
 ## API reference
 
